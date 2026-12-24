@@ -1,31 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-vibe="rain">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="login.css"> <!-- Link to the CSS file -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome back | Flicxer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d93a1a'/%3E%3Cpath d='M11 7h12v4h-7v4h6v4h-6v7h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Nunito:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
 </head>
-<body>
-    <div class="login-container">
-        <div class="login-box">
-            <h1 class="login-title">Welcome Back</h1>
-            <p class="login-subtitle">Please log in to continue</p>
-            <form class="login-form">
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
-                </div>
-                <button type="submit" class="login-btn">Log In</button>
-                <p class="signup-link">Don't have an account? <a href="signup.html">Sign Up</a></p>
-            </form>
-        </div>
-    </div>
+<body class="account">
+<div class="side"><a class="brand" href="index.html">Flicxer</a><img src="clothes/puddle.webp" width="900" height="900" alt=""></div>
+<main><h1>Welcome back</h1><p>Log in to continue.</p>
+<form data-note="This is a sample shop, so accounts are not switched on yet.">
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+<button class="btn">Log in</button><p class="said" role="status"></p>
+</form><p>New here? <a href="signUp.html">Sign up</a></p></main>
+<script src="shop.js"></script>
 </body>
 </html>

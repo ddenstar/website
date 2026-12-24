@@ -1,172 +1,75 @@
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-vibe="sunrise">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Flicxer</title>
-    <link rel="stylesheet" href="index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Rajdhani:wght@300&family=Sigmar&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flicxer | Find your vibe</title>
+<meta name="description" content="Tees, hoodies, jackets and bottoms in four moods: Sunrise, Saturday, After rain and Late night.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d93a1a'/%3E%3Cpath d='M11 7h12v4h-7v4h6v4h-6v7h-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Nunito:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <header class="headpage">
+<a class="skip" href="#new">Skip to the clothes</a>
+<div class="hero" id="home">
+<header>
+  <a class="brand" href="index.html">Flicxer</a>
+  <nav class="navbar" aria-label="Main"><a href="#new">Clothes</a><a href="#outfit">Build an outfit</a><a href="#about-us">About us</a><a href="#contact-us">Contact us</a></nav>
+  <div class="user"><a class="login" href="login.html">Log in</a><a class="login" href="signUp.html">Sign up</a><a class="bag-link" href="cart.html">Bag <span class="count">0</span></a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone menu"><a href="#new">Clothes</a><a href="#outfit">Build an outfit</a><a href="#about-us">About us</a><a href="#contact-us">Contact us</a><a href="login.html">Log in</a><a href="signUp.html">Sign up</a></nav></details></div>
+</header>
+<h1 aria-label="Find your vibe"><span class="one">FIND</span><span class="two">YOUR</span><span class="three">VIBE</span></h1>
+<div class="rack"></div>
+<p class="vibe-line" aria-live="polite"></p>
+<a class="explore" href="#new">Explore here</a>
+<div class="vibes" role="group" aria-label="Pick your vibe"></div>
+</div>
 
-        <h2 class="brand">Flicxer</h2>
-        <div class="user-actions">
-            <a href="login.html" class="login-btn">Log In</a>
-            <a href="signUp.html" class="signup-btn">Sign Up</a>
-            <div class="cart-icon">
-                <a href="cart.html" class="fas fa-shopping-cart"></a>
-                <span class="cart-count">0</span>
-            </div>
-        </div>
-        <nav class="navbar">
-            
-            <div class="navigation">
-            <a href="#home" class="nav-link"><h3>Home</h3></a>
-            <a href="#products" class="nav-link"><h3>Products</h3></a>
-            <a href="#about-us" class="nav-link"><h3>About Us</h3></a>
-            <a href="#contact-us" class="nav-link"><h3>Contact Us</h3></a>
-            </div>
+<main>
+<section class="shop" id="new">
+  <div class="top"><h2>New arrivals</h2><div class="pick" role="group" aria-label="Show"></div></div>
+  <p class="howmany" aria-live="polite"></p>
+  <ul class="grid"></ul>
+</section>
 
-            <div class="sandwich-container">
-                <div class="sandwich">
-                    <div class="sandwich-bar"></div>
-                    <div class="sandwich-bar"></div>
-                    <div class="sandwich-bar"></div>
-                </div>
-            </div>
-        </nav>
-        
-        <div class="main-page">
-            
-            <div class="mid-text">
-                <h1 class="size one">FIND</h1>
-                <h1 class="size two">YOUR</h1>
-            </div>
-            <img src="OIP.jpeg" class="img-head" alt="">
-        </div>
-        <div class="tottom-main-page">
-            <p class="p-text p-one">Check out our Captivating Cities shirt collection</p>
-            <h1 class="size three">VIBE</h1>
-         <div class="p-two"><p class="p-text ">Explore Here</p></div>
-        </div>
-        
-    </header>
-    <main class="main-header">
-        <div class="Products-main">
-            <h1 >New Arrivals</h1>
-        </div> 
-        <div class="grid-head">
-            <div class="grid-container">
-                <!-- Product 1 -->
-                <div class="grid-item">
-                    <img src="img1.webp" class="grid-img" alt="Black T-Shirt">
-                    <div class="grid-price">
-                        <p class="grid-p">City of Shirts</p>
-                        <p class="grid-p">$20</p>
-                    </div>
-                </div>
-    
-                <!-- Product 2 -->
-                <div class="grid-item">
-                    <img src="img2.webp" class="grid-img" alt="Black Hoodie">
-                    <div class="grid-price">
-                        <p class="grid-p">Street Smart Hoodie</p>
-                        <p class="grid-p">$35</p>
-                    </div>
-                </div>
-    
-                <!-- Product 3 -->
-                <div class="grid-item">
-                    <img src="img3.webp" class="grid-img" alt="Black Long Sleeve Shirt">
-                    <div class="grid-price">
-                        <p class="grid-p">Urban Sweat Shirt</p>
-                        <p class="grid-p">$30</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="Products-main-bottom">
-            <h3>Our Most Popular Items</h3>
-        </div> 
-    </main>
-    <footer class="footer">
-        <div class="container1">
-            <h1>WE'RE <br> PROUD OF <br> OUR CLOTHES</h1>
-            <div class="features">
-                <div class="feature">
-                    <div class="icon">✿</div>
-                    <p>DESIGNED BY LOCALS</p>
-                </div>
-                <div class="feature">
-                    <div class="icon">⚖</div>
-                    <p>INCLUSIVE SIZES</p>
-                </div>
-                <div class="feature">
-                    <div class="icon">🌍</div>
-                    <p>ECO-FRIENDLY PACKAGING</p>
-                </div>
-            </div>
-        </div>
-        
-    </footer>
+<section class="roof" aria-label="On the rooftop">
+  <img src="clothes/roof.webp" width="1600" height="960" loading="lazy" alt="A rail of bright clothes on a city rooftop at dusk">
+  <h2>Made for the city you walk through.</h2>
+</section>
 
-    <!-- Contact Us Section -->
-    <section id="contact-us" class="contact-section">
-        <div class="contact-container">
-            <h2 class="contact-title">Contact Us</h2>
-            <p class="contact-subtitle">We'd love to hear from you! Fill out the form below to get in touch.</p>
-            <form class="contact-form">
-                <div class="form-group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-                </div>
-                <button type="submit" class="contact-btn">Send Message</button>
-            </form>
-        </div>
-        <div class="contact-info">
-            <h3 class="info-title">Get In Touch</h3>
-            <div class="info-items">
-                <div class="info-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <p>123 Fashion Street, New York, NY</p>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-phone-alt"></i>
-                    <p>+1 (555) 123-4567333</p>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-envelope"></i>
-                    <p>support@flicxer.com</p>
-                </div>
-            </div>
-            <div class="social-media">
-                <a href="https://facebook.com" target="_blank" class="social-icon">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-                <a href="https://instagram.com" target="_blank" class="social-icon">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://linkedin.com" target="_blank" class="social-icon">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-            </div>
-        </div>
-    </section>
+<section class="outfit" id="outfit" data-vibe="saturday">
+  <div class="doll" aria-hidden="true"><img class="bottom" alt="" width="900" height="900"><img class="top" alt="" width="900" height="900"></div>
+  <form>
+    <h2>Build the outfit</h2>
+    <div class="turn"><button type="button" data-turn="top" data-by="-1" aria-label="Previous top">‹</button><p class="now-top" aria-live="polite"></p><button type="button" data-turn="top" data-by="1" aria-label="Next top">›</button></div>
+    <div class="turn"><button type="button" data-turn="bottom" data-by="-1" aria-label="Previous bottom">‹</button><p class="now-bottom" aria-live="polite"></p><button type="button" data-turn="bottom" data-by="1" aria-label="Next bottom">›</button></div>
+    <fieldset><legend>Size for both</legend><div class="sizes"></div></fieldset>
+    <button class="btn">Add both, <span class="sum"></span></button>
+  </form>
+</section>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="index.js"></script>
-   
+<section class="proud" id="about-us">
+  <h2>We're proud of our clothes</h2>
+  <ul><li><b>Designed by locals</b>The people who draw our clothes live in the city they are for.</li><li><b>Inclusive sizes</b>Every piece comes in seven sizes, from XS to 3XL.</li><li><b>Eco-friendly packaging</b>Your order comes in packaging chosen to be kinder to the planet.</li></ul>
+</section>
+
+<section class="contact" id="contact-us">
+  <div><h2>Contact us</h2><p>We'd love to hear from you.</p><address>123 Fashion Street, New York, NY<br>support@flicxer.com</address></div>
+  <form data-note="This is a sample shop, so your message was not sent.">
+    <label>Full name<input name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label class="wide">Message<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn">Send message</button><p class="said" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><a class="brand" href="#home">Flicxer</a><p>A sample shop. Nothing here is for sale yet.</p></footer>
+
+<dialog id="piece" aria-labelledby="piece-name"><div class="sheet"></div></dialog>
+<dialog id="bag" aria-labelledby="bag-name"><div class="drawer"><div class="drawer-top"><h2 id="bag-name">Your bag</h2><button type="button" class="x" data-close>Close</button></div><ul class="lines"></ul><div class="due"><p><span>Total</span><b class="total"></b></p><button type="button" class="btn pay">Check out</button><p class="paynote" role="status"></p></div></div></dialog>
+<script src="shop.js"></script>
+<script src="index.js"></script>
 </body>
 </html>
